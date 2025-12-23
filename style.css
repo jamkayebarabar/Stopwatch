@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffacd5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.calc-title {
+  text-align: top;
+  font-size: 48px;
+  font-weight: bold;
+  color: #e91d8d;
+  margin-bottom: 30px;
+}
+.stopwatch-container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 420px;
+}
+
+#display {
+  font-size: 60px;
+  font-weight: bold;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px; 
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.start { background: #f86175; color: white; }
+.stop  { background: #f5b7b1; color: #555; }
+.reset { background: #e0e0e0; color: #555; }
+.lap   { background: #f559af; color: #333; }
+
+button:hover {
+  opacity: 0.9;
+}
+
+.laps-container {
+  text-align: left;
+}
+
+.laps-container h3 {
+  margin: 0 0 10px 0;
+}
+
+#laps {
+  list-style: none;
+  padding: 0;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#laps li {
+  background: #f7f7f7;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
